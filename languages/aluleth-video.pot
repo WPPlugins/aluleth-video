@@ -1,0 +1,3078 @@
+# Copyright (C) 2026 Aluleth
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Aluleth Video 0.1.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aluleth-video\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-25T12:46:31+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: aluleth-video\n"
+
+#. Plugin Name of the plugin
+#: aluleth-video.php
+#: includes/class-privacy.php:44
+msgid "Aluleth Video"
+msgstr ""
+
+#. Description of the plugin
+#: aluleth-video.php
+msgid "A fast, private video player for WordPress: your own videos, YouTube and Vimeo with nothing loaded before the click, chapters, subtitles, speed, picture in picture and a sticky player. Self-hosted videos are streamed from a protected folder through short-lived links, with no download button, and are only shown to the people you choose."
+msgstr ""
+
+#. Author of the plugin
+#: aluleth-video.php
+#: core/src/class-admin.php:122
+msgid "Aluleth"
+msgstr ""
+
+#. Author URI of the plugin
+#: aluleth-video.php
+msgid "https://profiles.wordpress.org/aluleth/"
+msgstr ""
+
+#: core/src/class-access.php:44
+msgid "See contacts and export them"
+msgstr ""
+
+#: core/src/class-access.php:48
+msgid "Settings and connections"
+msgstr ""
+
+#: core/src/class-access.php:50
+msgid "Includes API keys of your tools: give it only to people you trust."
+msgstr ""
+
+#: core/src/class-access.php:152
+msgid "What each role can do"
+msgstr ""
+
+#: core/src/class-access.php:152
+msgid "Administrators can always do everything. People only see the screens they are allowed to use."
+msgstr ""
+
+#: core/src/class-access.php:153
+msgid "What they can do"
+msgstr ""
+
+#. translators: 1: role, 2: what the role can do.
+#: core/src/class-access.php:163
+#: core/src/class-access.php:165
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: core/src/class-admin.php:123
+msgid "Dashboard"
+msgstr ""
+
+#: core/src/class-admin.php:132
+#: core/src/class-admin.php:192
+msgid "Contacts"
+msgstr ""
+
+#: core/src/class-admin.php:156
+#: core/src/class-connections.php:142
+#: core/src/class-settings.php:191
+#: core/src/class-setup.php:313
+msgid "Sorry, you are not allowed to see this page."
+msgstr ""
+
+#: core/src/class-admin.php:168
+msgid "Sorry, you are not allowed to see contacts."
+msgstr ""
+
+#: core/src/class-admin.php:192
+#: core/src/class-admin.php:196
+#: core/src/class-dashboard.php:351
+#: core/src/class-import-admin.php:243
+msgid "Import contacts"
+msgstr ""
+
+#: core/src/class-admin.php:193
+msgid "Search contacts"
+msgstr ""
+
+#: core/src/class-admin.php:193
+msgid "Name or email"
+msgstr ""
+
+#: core/src/class-admin.php:193
+msgid "Search"
+msgstr ""
+
+#: core/src/class-admin.php:196
+msgid "No contact matches your search."
+msgstr ""
+
+#: core/src/class-admin.php:196
+msgid "No contacts yet. They appear here when someone sends one of your forms, or import the list you had in another tool."
+msgstr ""
+
+#: core/src/class-admin.php:200
+msgid "Name"
+msgstr ""
+
+#: core/src/class-admin.php:200
+#: core/src/class-admin.php:251
+#: core/src/class-import.php:54
+msgid "Email"
+msgstr ""
+
+#: core/src/class-admin.php:200
+#: core/src/class-admin.php:253
+#: core/src/class-connections.php:248
+msgid "Status"
+msgstr ""
+
+#: core/src/class-admin.php:200
+msgid "Last activity"
+msgstr ""
+
+#: core/src/class-admin.php:210
+msgid "(no name)"
+msgstr ""
+
+#: core/src/class-admin.php:242
+#: core/src/class-dashboard.php:645
+#: core/src/class-import-admin.php:242
+msgid "All contacts"
+msgstr ""
+
+#: core/src/class-admin.php:244
+msgid "This contact does not exist."
+msgstr ""
+
+#: core/src/class-admin.php:252
+#: core/src/class-import.php:58
+msgid "Phone"
+msgstr ""
+
+#: core/src/class-admin.php:254
+msgid "Contact since"
+msgstr ""
+
+#: core/src/class-admin.php:273
+msgid "History"
+msgstr ""
+
+#: core/src/class-admin.php:288
+#: core/src/class-import-admin.php:387
+msgid "Subscribed"
+msgstr ""
+
+#: core/src/class-admin.php:289
+#: core/src/class-import-admin.php:388
+msgid "Waiting for confirmation"
+msgstr ""
+
+#: core/src/class-admin.php:290
+msgid "Unsubscribed"
+msgstr ""
+
+#: core/src/class-admin.php:291
+msgid "Bounced"
+msgstr ""
+
+#: core/src/class-admin.php:292
+msgid "Marked as spam"
+msgstr ""
+
+#: core/src/class-admin.php:293
+#: core/src/class-import-admin.php:386
+msgid "Not subscribed"
+msgstr ""
+
+#: core/src/class-connections.php:46
+#: core/src/class-queue.php:419
+#: core/src/class-setup.php:279
+#: core/src/class-setup.php:379
+msgid "Sorry, you are not allowed to do this."
+msgstr ""
+
+#. translators: %s: service name.
+#: core/src/class-connections.php:64
+#, php-format
+msgid "%s is disconnected. Forms that send to it will show the sends as failed until you connect it again."
+msgstr ""
+
+#: core/src/class-connections.php:84
+msgid "Paste the key first."
+msgstr ""
+
+#. translators: 1: service name, 2: account name.
+#: core/src/class-connections.php:102
+#, php-format
+msgid "%1$s is connected (%2$s). Choose it in a form’s Settings › Integrations."
+msgstr ""
+
+#. translators: %s: service name.
+#: core/src/class-connections.php:104
+#, php-format
+msgid "The %s connection works."
+msgstr ""
+
+#: core/src/class-connections.php:118
+#: core/src/class-connections.php:150
+#: core/src/class-settings.php:140
+msgid "Connections"
+msgstr ""
+
+#: core/src/class-connections.php:151
+msgid "Send your contacts to the tools you already use. Each form chooses where its entries go, in its Settings › Integrations. Sending happens in the background, so a slow tool never slows down your forms."
+msgstr ""
+
+#: core/src/class-connections.php:154
+msgid "Sent again successfully."
+msgstr ""
+
+#: core/src/class-connections.php:156
+msgid "It failed again. The reason is shown in the list below."
+msgstr ""
+
+#: core/src/class-connections.php:170
+msgid "Email marketing and CRM"
+msgstr ""
+
+#: core/src/class-connections.php:171
+msgid "Team alerts"
+msgstr ""
+
+#: core/src/class-connections.php:172
+msgid "Automation"
+msgstr ""
+
+#: core/src/class-connections.php:211
+#: core/src/class-connections.php:214
+#: core/src/class-security.php:518
+msgid "Ready"
+msgstr ""
+
+#. translators: %s: plugin name, e.g. MailPoet.
+#: core/src/class-connections.php:216
+#, php-format
+msgid "%s is active on this site: no key needed."
+msgstr ""
+
+#: core/src/class-connections.php:218
+msgid "Not installed"
+msgstr ""
+
+#: core/src/class-connections.php:225
+msgid "Find the plugin"
+msgstr ""
+
+#: core/src/class-connections.php:238
+msgid "Recent sends"
+msgstr ""
+
+#: core/src/class-connections.php:238
+msgid "Filter"
+msgstr ""
+
+#: core/src/class-connections.php:239
+msgid "All"
+msgstr ""
+
+#: core/src/class-connections.php:240
+msgid "Problems"
+msgstr ""
+
+#: core/src/class-connections.php:244
+msgid "No problem: every send went through."
+msgstr ""
+
+#: core/src/class-connections.php:244
+msgid "Nothing sent yet. Sends appear here once a form has an integration and receives an entry."
+msgstr ""
+
+#: core/src/class-connections.php:248
+msgid "When"
+msgstr ""
+
+#: core/src/class-connections.php:248
+msgid "Tool"
+msgstr ""
+
+#: core/src/class-connections.php:248
+msgid "From"
+msgstr ""
+
+#: core/src/class-connections.php:248
+msgid "Details"
+msgstr ""
+
+#: core/src/class-connections.php:271
+msgid "Connected"
+msgstr ""
+
+#: core/src/class-connections.php:271
+msgid "Not connected"
+msgstr ""
+
+#. translators: 1: account name, 2: date.
+#: core/src/class-connections.php:279
+#, php-format
+msgid "Account: %1$s · connected on %2$s"
+msgstr ""
+
+#. translators: 1: account name, 2: date.
+#: core/src/class-connections.php:279
+msgid "Key ending in"
+msgstr ""
+
+#: core/src/class-connections.php:280
+msgid "Test the connection"
+msgstr ""
+
+#: core/src/class-connections.php:281
+msgid "Disconnect"
+msgstr ""
+
+#: core/src/class-connections.php:292
+msgid "Connect"
+msgstr ""
+
+#: core/src/class-connections.php:327
+msgid "Send again"
+msgstr ""
+
+#. translators: 1: object type, 2: id.
+#: core/src/class-connections.php:352
+#, php-format
+msgid "%1$s #%2$d"
+msgstr ""
+
+#. translators: %s: change in percent, e.g. +18%.
+#: core/src/class-dashboard.php:179
+#, php-format
+msgid "%s vs the 12 months before"
+msgstr ""
+
+#. translators: 1: change in percent, e.g. +18%, 2: number of days.
+#: core/src/class-dashboard.php:182
+#, php-format
+msgid "%1$s vs the %2$d days before"
+msgstr ""
+
+#. translators: %s: number of contacts.
+#: core/src/class-dashboard.php:211
+#, php-format
+msgid "%s from an import"
+msgid_plural "%s from an import"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-dashboard.php:217
+#: core/src/class-dashboard.php:250
+#: core/src/class-import-admin.php:458
+msgid "New contacts"
+msgstr ""
+
+#: core/src/class-dashboard.php:224
+msgid "Newsletter subscribers"
+msgstr ""
+
+#. translators: %s: percentage of contacts.
+#: core/src/class-dashboard.php:227
+#, php-format
+msgid "%s of your contacts"
+msgstr ""
+
+#: core/src/class-dashboard.php:290
+msgid "Writes your pages, forms and emails"
+msgstr ""
+
+#: core/src/class-dashboard.php:303
+msgid "Show your forms at the right moment"
+msgstr ""
+
+#: core/src/class-dashboard.php:304
+msgid "Emails that land in the inbox"
+msgstr ""
+
+#. translators: %s: first name of the user.
+#: core/src/class-dashboard.php:324
+#, php-format
+msgid "Good morning, %s"
+msgstr ""
+
+#. translators: %s: first name of the user.
+#: core/src/class-dashboard.php:327
+#, php-format
+msgid "Good afternoon, %s"
+msgstr ""
+
+#. translators: %s: first name of the user.
+#: core/src/class-dashboard.php:330
+#, php-format
+msgid "Good evening, %s"
+msgstr ""
+
+#. translators: %s: number of entries.
+#: core/src/class-dashboard.php:339
+#, php-format
+msgid "%s new entry is waiting for you."
+msgid_plural "%s new entries are waiting for you."
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-dashboard.php:341
+msgid "Everything is handled. Here is how your site is doing."
+msgstr ""
+
+#: core/src/class-dashboard.php:343
+#: includes/class-screens.php:350
+msgid "Period"
+msgstr ""
+
+#: core/src/class-dashboard.php:345
+msgid "7 days"
+msgstr ""
+
+#: core/src/class-dashboard.php:346
+msgid "30 days"
+msgstr ""
+
+#: core/src/class-dashboard.php:347
+msgid "12 months"
+msgstr ""
+
+#. translators: %s: number of failed sends.
+#: core/src/class-dashboard.php:368
+#, php-format
+msgid "%s send to one of your tools failed this week."
+msgid_plural "%s sends to your tools failed this week."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of failed sends.
+#: core/src/class-dashboard.php:368
+msgid "See what happened"
+msgstr ""
+
+#: core/src/class-dashboard.php:372
+msgid "Key numbers"
+msgstr ""
+
+#: core/src/class-dashboard.php:388
+msgid "To handle"
+msgstr ""
+
+#. translators: %s: number of entries.
+#: core/src/class-dashboard.php:403
+#, php-format
+msgid "+%s more"
+msgid_plural "+%s more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-dashboard.php:406
+msgid "Nothing to handle right now."
+msgstr ""
+
+#: core/src/class-dashboard.php:511
+msgid "Chart of the period, the same numbers are in the table below."
+msgstr ""
+
+#: core/src/class-dashboard.php:538
+msgid "Your first entries and contacts will draw this chart."
+msgstr ""
+
+#: core/src/class-dashboard.php:542
+#: core/src/class-import-admin.php:328
+#: includes/class-privacy.php:101
+msgid "Date"
+msgstr ""
+
+#: core/src/class-dashboard.php:566
+#: core/src/class-service-kit.php:272
+msgid "Forms"
+msgstr ""
+
+#: core/src/class-dashboard.php:567
+#: core/src/class-import-admin.php:248
+msgid "Import"
+msgstr ""
+
+#: core/src/class-dashboard.php:568
+#: core/src/class-dashboard.php:569
+msgid "Shop customers"
+msgstr ""
+
+#: core/src/class-dashboard.php:570
+msgid "New user accounts"
+msgstr ""
+
+#: core/src/class-dashboard.php:574
+msgid "Other"
+msgstr ""
+
+#: core/src/class-dashboard.php:586
+msgid "Where new contacts come from"
+msgstr ""
+
+#: core/src/class-dashboard.php:588
+msgid "No new contact in this period."
+msgstr ""
+
+#. translators: 1: number of contacts, 2: list name.
+#: core/src/class-dashboard.php:635
+#, php-format
+msgid "%1$s contact imported from %2$s"
+msgid_plural "%1$s contacts imported from %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-dashboard.php:645
+msgid "Recent activity"
+msgstr ""
+
+#: core/src/class-dashboard.php:647
+msgid "Nothing yet."
+msgstr ""
+
+#: core/src/class-dashboard.php:669
+msgid "Yesterday"
+msgstr ""
+
+#: core/src/class-dashboard.php:681
+msgid "Your Aluleth tools"
+msgstr ""
+
+#: core/src/class-dashboard.php:684
+#: core/src/class-security.php:502
+msgid "Active"
+msgstr ""
+
+#: core/src/class-dashboard.php:684
+msgid "Soon"
+msgstr ""
+
+#: core/src/class-events.php:106
+msgid "Became a contact"
+msgstr ""
+
+#: core/src/class-events.php:107
+msgid "Tagged"
+msgstr ""
+
+#: core/src/class-events.php:108
+msgid "Sent a form"
+msgstr ""
+
+#: core/src/class-events.php:109
+msgid "Received an email"
+msgstr ""
+
+#: core/src/class-events.php:110
+msgid "An email bounced"
+msgstr ""
+
+#: core/src/class-events.php:111
+msgid "Marked an email as spam"
+msgstr ""
+
+#: core/src/class-events.php:112
+msgid "Gave consent"
+msgstr ""
+
+#: core/src/class-events.php:113
+msgid "Withdrew consent"
+msgstr ""
+
+#: core/src/class-import-admin.php:55
+msgid "Sorry, you are not allowed to import contacts."
+msgstr ""
+
+#: core/src/class-import-admin.php:111
+#: core/src/class-import-admin.php:162
+msgid "This import has expired. Please start again."
+msgstr ""
+
+#: core/src/class-import-admin.php:142
+#: core/src/class-import-admin.php:166
+msgid "The import file cannot be read right now. Your contacts are safe: click Continue in a few minutes to go on where it stopped."
+msgstr ""
+
+#: core/src/class-import-admin.php:204
+msgid "This file is no longer available."
+msgstr ""
+
+#. translators: 1: rows done, 2: total rows.
+#: core/src/class-import-admin.php:233
+#: core/src/class-import-admin.php:438
+#, php-format
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: core/src/class-import-admin.php:234
+msgid "The import stopped because of a connection problem. Your contacts are safe: click Continue to go on where it stopped."
+msgstr ""
+
+#: core/src/class-import-admin.php:235
+#: core/src/class-import-admin.php:322
+#: core/src/class-import-admin.php:442
+msgid "Continue"
+msgstr ""
+
+#: core/src/class-import-admin.php:246
+msgid "Choose your list"
+msgstr ""
+
+#: core/src/class-import-admin.php:247
+msgid "Match the columns"
+msgstr ""
+
+#: core/src/class-import-admin.php:285
+msgid "Bring the list you had in another tool. Your contacts stay on your own site."
+msgstr ""
+
+#: core/src/class-import-admin.php:287
+#: includes/class-screens.php:114
+msgid "Source"
+msgstr ""
+
+#: core/src/class-import-admin.php:289
+msgid "A file"
+msgstr ""
+
+#: core/src/class-import-admin.php:289
+msgid "CSV, TXT or ZIP exported from Mailchimp, Brevo, MailerLite, Kit, ActiveCampaign, systeme.io, Excel or Google Sheets."
+msgstr ""
+
+#: core/src/class-import-admin.php:290
+msgid "Paste addresses"
+msgstr ""
+
+#: core/src/class-import-admin.php:290
+msgid "A few addresses copied from an email or a document."
+msgstr ""
+
+#: core/src/class-import-admin.php:291
+#: core/src/class-import.php:483
+msgid "WordPress users"
+msgstr ""
+
+#: core/src/class-import-admin.php:291
+msgid "The people who have an account on this site."
+msgstr ""
+
+#: core/src/class-import-admin.php:298
+msgid "Your file"
+msgstr ""
+
+#. translators: %s: maximum upload size, e.g. 64 MB.
+#: core/src/class-import-admin.php:301
+#, php-format
+msgid "Up to %s. Columns can be separated by commas, semicolons or tabs, in any encoding."
+msgstr ""
+
+#: core/src/class-import-admin.php:302
+msgid "How do I get this file?"
+msgstr ""
+
+#: core/src/class-import-admin.php:303
+msgid "In your old tool, open the page that lists your contacts (often called Contacts, Subscribers or Audience) and look for Export. Choose CSV."
+msgstr ""
+
+#: core/src/class-import-admin.php:304
+msgid "Mailchimp gives a ZIP file with one file per status. Import the ZIP as it is: people who unsubscribed or bounced stay out of your emails."
+msgstr ""
+
+#: core/src/class-import-admin.php:305
+msgid "Excel: File › Save as › CSV. Google Sheets: File › Download › CSV."
+msgstr ""
+
+#: core/src/class-import-admin.php:308
+msgid "Addresses"
+msgstr ""
+
+#: core/src/class-import-admin.php:310
+msgid "One person per line. You can add the name before the address or after a comma."
+msgstr ""
+
+#: core/src/class-import-admin.php:312
+msgid "Roles to import"
+msgstr ""
+
+#: core/src/class-import-admin.php:327
+msgid "Recent imports"
+msgstr ""
+
+#: core/src/class-import-admin.php:328
+msgid "List"
+msgstr ""
+
+#: core/src/class-import-admin.php:328
+msgid "New"
+msgstr ""
+
+#: core/src/class-import-admin.php:328
+#: core/src/class-import-admin.php:459
+msgid "Updated"
+msgstr ""
+
+#: core/src/class-import-admin.php:328
+#: core/src/class-import-admin.php:464
+msgid "Not imported"
+msgstr ""
+
+#. translators: %d: number of days.
+#: core/src/class-import-admin.php:334
+#, php-format
+msgid "Imports are listed here for %d day."
+msgid_plural "Imports are listed here for %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of users.
+#: core/src/class-import-admin.php:352
+#, php-format
+msgid "%s user will be imported with their name and email address."
+msgid_plural "%s users will be imported with their name and email address."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: file name, 2: number of rows.
+#: core/src/class-import-admin.php:355
+#, php-format
+msgid "%1$s: %2$s row found. Check where each column goes."
+msgid_plural "%1$s: %2$s rows found. Check where each column goes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-import-admin.php:357
+msgid "Column in your file"
+msgstr ""
+
+#: core/src/class-import-admin.php:357
+msgid "Examples"
+msgstr ""
+
+#: core/src/class-import-admin.php:357
+msgid "Import as"
+msgstr ""
+
+#: core/src/class-import-admin.php:374
+msgid "Custom field name"
+msgstr ""
+
+#: core/src/class-import-admin.php:374
+msgid "Field name"
+msgstr ""
+
+#: core/src/class-import-admin.php:384
+msgid "Marketing emails"
+msgstr ""
+
+#: core/src/class-import-admin.php:386
+msgid "They only receive emails linked to what they do on your site (orders, account, replies)."
+msgstr ""
+
+#: core/src/class-import-admin.php:387
+msgid "They agreed to receive your newsletters and offers."
+msgstr ""
+
+#: core/src/class-import-admin.php:388
+msgid "You will be able to ask them to confirm by email."
+msgstr ""
+
+#: core/src/class-import-admin.php:395
+msgid "Your file has a status column: it is used for each person. People who unsubscribed, bounced or marked emails as spam stay out of your marketing emails. Subscribed people are imported as subscribed only if you tick the box above."
+msgstr ""
+
+#: core/src/class-import-admin.php:397
+msgid "People who unsubscribed in the past are never subscribed again by an import."
+msgstr ""
+
+#: core/src/class-import-admin.php:401
+msgid "People already in your contacts"
+msgstr ""
+
+#: core/src/class-import-admin.php:403
+msgid "Fill in only what is missing"
+msgstr ""
+
+#: core/src/class-import-admin.php:404
+msgid "Replace with the values of the file"
+msgstr ""
+
+#: core/src/class-import-admin.php:405
+msgid "Leave them as they are"
+msgstr ""
+
+#: core/src/class-import-admin.php:412
+msgid "Add tags to everyone"
+msgstr ""
+
+#: core/src/class-import-admin.php:413
+msgid "For example: Mailchimp, Newsletter"
+msgstr ""
+
+#: core/src/class-import-admin.php:417
+msgid "Separate tags with commas. A tag helps you find this group later."
+msgstr ""
+
+#. translators: %s: number of rows.
+#: core/src/class-import-admin.php:420
+#, php-format
+msgid "Import %s contact"
+msgid_plural "Import %s contacts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-import-admin.php:422
+msgid "Cancel this import"
+msgstr ""
+
+#: core/src/class-import-admin.php:435
+msgid "Importing your contacts… You can keep this page open; it only takes a moment for most lists."
+msgstr ""
+
+#: core/src/class-import-admin.php:455
+msgid "Import finished"
+msgstr ""
+
+#: core/src/class-import-admin.php:462
+msgid "Already there, left as they were"
+msgstr ""
+
+#. translators: %s: number of rows.
+#: core/src/class-import-admin.php:471
+#, php-format
+msgid "%s address appeared more than once in the file and was merged."
+msgid_plural "%s addresses appeared more than once in the file and were merged."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of contacts.
+#: core/src/class-import-admin.php:475
+#, php-format
+msgid "%s person had unsubscribed before and stays unsubscribed."
+msgid_plural "%s people had unsubscribed before and stay unsubscribed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of tags.
+#: core/src/class-import-admin.php:479
+#, php-format
+msgid "Tags added: %s"
+msgstr ""
+
+#: core/src/class-import-admin.php:482
+msgid "See your contacts"
+msgstr ""
+
+#: core/src/class-import-admin.php:482
+msgid "Import another list"
+msgstr ""
+
+#: core/src/class-import-admin.php:495
+msgid "Download the rows not imported"
+msgstr ""
+
+#: core/src/class-import-admin.php:499
+msgid "Some of the rows not imported could not be written to the list to download (the uploads folder could not be written at that moment)."
+msgstr ""
+
+#: core/src/class-import.php:53
+msgid "Do not import"
+msgstr ""
+
+#: core/src/class-import.php:55
+msgid "First name"
+msgstr ""
+
+#: core/src/class-import.php:56
+msgid "Last name"
+msgstr ""
+
+#: core/src/class-import.php:57
+msgid "Full name (split in two)"
+msgstr ""
+
+#: core/src/class-import.php:59
+#: core/src/class-privacy.php:93
+msgid "Tags"
+msgstr ""
+
+#: core/src/class-import.php:60
+msgid "Status in the old tool"
+msgstr ""
+
+#: core/src/class-import.php:61
+msgid "Unsubscribed (yes / no)"
+msgstr ""
+
+#: core/src/class-import.php:62
+msgid "Country"
+msgstr ""
+
+#: core/src/class-import.php:63
+msgid "Language"
+msgstr ""
+
+#: core/src/class-import.php:64
+msgid "Custom field"
+msgstr ""
+
+#: core/src/class-import.php:409
+msgid "The file could not be uploaded. It may be bigger than your server allows."
+msgstr ""
+
+#: core/src/class-import.php:414
+msgid "Please choose a CSV, TXT or ZIP file. In Excel or Google Sheets, use \"Save as\" or \"Download\" › CSV."
+msgstr ""
+
+#: core/src/class-import.php:417
+msgid "The file could not be uploaded."
+msgstr ""
+
+#: core/src/class-import.php:421
+#: core/src/class-import.php:518
+#: core/src/class-import.php:525
+msgid "The uploads folder is not writable."
+msgstr ""
+
+#: core/src/class-import.php:435
+#: core/src/class-import.php:557
+msgid "The file could not be read. Please try again."
+msgstr ""
+
+#: core/src/class-import.php:468
+msgid "Paste at least one email address."
+msgstr ""
+
+#: core/src/class-import.php:470
+msgid "Pasted addresses"
+msgstr ""
+
+#: core/src/class-import.php:510
+#: core/src/class-import.php:531
+msgid "This file is empty."
+msgstr ""
+
+#. translators: %d: column number.
+#: core/src/class-import.php:542
+#, php-format
+msgid "Column %d"
+msgstr ""
+
+#: core/src/class-import.php:726
+msgid "Choose which column holds the email addresses."
+msgstr ""
+
+#: core/src/class-import.php:733
+msgid "To import people as subscribed, confirm that they agreed to receive your emails."
+msgstr ""
+
+#: core/src/class-import.php:901
+msgid "No email address"
+msgstr ""
+
+#: core/src/class-import.php:901
+msgid "Not a valid email address"
+msgstr ""
+
+#: core/src/class-import.php:961
+msgid "Could not be saved"
+msgstr ""
+
+#: core/src/class-import.php:994
+msgid "These people agreed to receive my marketing emails (for example they subscribed to my newsletter) and I can prove it."
+msgstr ""
+
+#: core/src/class-import.php:1022
+msgid "Reason"
+msgstr ""
+
+#: core/src/class-import.php:1065
+msgid "Your server cannot open ZIP files. Unzip the file on your computer and import the CSV files one by one."
+msgstr ""
+
+#: core/src/class-import.php:1069
+#: core/src/class-import.php:1087
+msgid "This ZIP file could not be opened."
+msgstr ""
+
+#: core/src/class-import.php:1119
+msgid "No CSV file was found in this ZIP file."
+msgstr ""
+
+#: core/src/class-integrations.php:234
+#: core/src/class-integrations.php:271
+msgid "No newsletter consent was given, so nothing was sent."
+msgstr ""
+
+#: core/src/class-integrations.php:265
+msgid "This tool is no longer available on this site."
+msgstr ""
+
+#. translators: %s: tool name, e.g. "MailPoet".
+#: core/src/class-integrations.php:314
+#, php-format
+msgid "Sent to %s"
+msgstr ""
+
+#. translators: %s: tool name, e.g. "MailPoet".
+#: core/src/class-integrations.php:318
+#, php-format
+msgid "Could not be sent to %s"
+msgstr ""
+
+#: core/src/class-integrations.php:369
+msgid "This tool cannot be tested this way."
+msgstr ""
+
+#: core/src/class-integrations.php:377
+msgid "Example answer"
+msgstr ""
+
+#: core/src/class-integrations.php:384
+#: core/src/class-service-discord.php:139
+#: core/src/class-service-slack.php:139
+#: core/src/class-service-telegram.php:193
+msgid "Test"
+msgstr ""
+
+#: core/src/class-integrations.php:385
+msgid "Person"
+msgstr ""
+
+#: core/src/class-paypal.php:255
+msgid "PayPal is not set up yet."
+msgstr ""
+
+#: core/src/class-paypal.php:276
+#: core/src/class-paypal.php:319
+msgid "PayPal could not be reached. Please try again in a moment."
+msgstr ""
+
+#: core/src/class-paypal.php:280
+msgid "PayPal did not accept the Client ID and secret. Copy them again from your PayPal app, and check the mode (test or live)."
+msgstr ""
+
+#: core/src/class-paypal.php:510
+msgid "PayPal accepted the keys. Test mode: no real money moves."
+msgstr ""
+
+#: core/src/class-paypal.php:510
+msgid "PayPal accepted the keys. Live mode: payments are real."
+msgstr ""
+
+#: core/src/class-paypal.php:530
+msgid "Aluleth takes no fee on your payments. Only PayPal's own fees apply, paid to PayPal."
+msgstr ""
+
+#: core/src/class-paypal.php:532
+#: core/src/class-settings.php:113
+msgid "PayPal"
+msgstr ""
+
+#: core/src/class-paypal.php:532
+msgid "Visitors pay with PayPal, Pay Later, or a debit or credit card without a PayPal account. The money goes straight to your PayPal account."
+msgstr ""
+
+#: core/src/class-paypal.php:533
+msgid "Ready · test mode"
+msgstr ""
+
+#: core/src/class-paypal.php:533
+msgid "Ready · live"
+msgstr ""
+
+#: core/src/class-paypal.php:533
+#: core/src/class-security.php:518
+msgid "Not set up"
+msgstr ""
+
+#: core/src/class-paypal.php:534
+msgid "Mode"
+msgstr ""
+
+#: core/src/class-paypal.php:534
+msgid "Test (sandbox): no real money"
+msgstr ""
+
+#: core/src/class-paypal.php:534
+msgid "Live: real payments"
+msgstr ""
+
+#: core/src/class-paypal.php:536
+msgid "Test app (sandbox)"
+msgstr ""
+
+#: core/src/class-paypal.php:537
+msgid "Live app"
+msgstr ""
+
+#: core/src/class-paypal.php:539
+#: core/src/class-security.php:524
+msgid "Where to find the keys"
+msgstr ""
+
+#: core/src/class-paypal.php:540
+msgid "Client ID"
+msgstr ""
+
+#. translators: %s: last 4 characters of the saved secret.
+#. translators: %s: last 4 characters of the saved key.
+#: core/src/class-paypal.php:542
+#: core/src/class-security.php:579
+#, php-format
+msgid "Saved, ending in %s"
+msgstr ""
+
+#: core/src/class-paypal.php:543
+msgid "Secret"
+msgstr ""
+
+#: core/src/class-paypal.php:545
+#: core/src/class-security.php:554
+msgid "Remove these keys"
+msgstr ""
+
+#: core/src/class-paypal.php:549
+#: core/src/class-security.php:552
+msgid "Save and check the keys"
+msgstr ""
+
+#: core/src/class-paypal.php:549
+msgid "Checks the keys of the mode chosen above."
+msgstr ""
+
+#: core/src/class-paypal.php:551
+#: core/src/class-settings.php:114
+msgid "Payment options"
+msgstr ""
+
+#: core/src/class-paypal.php:552
+msgid "Currency"
+msgstr ""
+
+#: core/src/class-paypal.php:557
+msgid "Button colour"
+msgstr ""
+
+#: core/src/class-paypal.php:559
+msgid "Gold (PayPal's own)"
+msgstr ""
+
+#: core/src/class-paypal.php:560
+msgid "Blue"
+msgstr ""
+
+#: core/src/class-paypal.php:561
+msgid "Black"
+msgstr ""
+
+#: core/src/class-paypal.php:562
+msgid "White"
+msgstr ""
+
+#: core/src/class-paypal.php:563
+msgid "Silver"
+msgstr ""
+
+#: core/src/class-paypal.php:567
+msgid "Button shape"
+msgstr ""
+
+#: core/src/class-paypal.php:567
+msgid "Rounded corners"
+msgstr ""
+
+#: core/src/class-paypal.php:567
+msgid "Pill"
+msgstr ""
+
+#: core/src/class-paypal.php:569
+msgid "Card without a PayPal account"
+msgstr ""
+
+#: core/src/class-paypal.php:569
+msgid "A \"Debit or credit card\" button, filled in on PayPal's side."
+msgstr ""
+
+#: core/src/class-paypal.php:570
+msgid "Pay Later"
+msgstr ""
+
+#: core/src/class-paypal.php:570
+msgid "Shown by PayPal where it is offered (amount and country rules apply)."
+msgstr ""
+
+#: core/src/class-paypal.php:571
+msgid "Email a receipt to the payer"
+msgstr ""
+
+#: core/src/class-paypal.php:571
+msgid "Sent when the form has an email field and no confirmation email of its own."
+msgstr ""
+
+#: core/src/class-paypal.php:586
+msgid "PayPal receives the amount, the items, the visitor's IP address and browser details, and the payment details the visitor types in PayPal's window. Mention it in your privacy policy."
+msgstr ""
+
+#: core/src/class-privacy.php:35
+#: core/src/class-privacy.php:49
+msgid "Aluleth contacts"
+msgstr ""
+
+#: core/src/class-privacy.php:100
+msgid "Contact"
+msgstr ""
+
+#: core/src/class-privacy.php:111
+msgid "Contact history"
+msgstr ""
+
+#: core/src/class-privacy.php:115
+msgid "Event"
+msgstr ""
+
+#: core/src/class-privacy.php:119
+msgid "Date (UTC)"
+msgstr ""
+
+#: core/src/class-privacy.php:144
+msgid "The contact could not be deleted completely. Please try again."
+msgstr ""
+
+#: core/src/class-queue.php:212
+msgid "The task stopped before the end several times."
+msgstr ""
+
+#: core/src/class-queue.php:266
+msgid "The task data could not be read."
+msgstr ""
+
+#: core/src/class-queue.php:283
+msgid "The plugin that runs this task is not active."
+msgstr ""
+
+#: core/src/class-queue.php:491
+msgid "Sent"
+msgstr ""
+
+#: core/src/class-queue.php:493
+msgid "Not sent"
+msgstr ""
+
+#: core/src/class-queue.php:495
+msgid "Failed"
+msgstr ""
+
+#: core/src/class-queue.php:497
+msgid "Sending…"
+msgstr ""
+
+#: core/src/class-queue.php:499
+msgid "Will try again"
+msgstr ""
+
+#: core/src/class-queue.php:499
+msgid "Waiting"
+msgstr ""
+
+#. translators: 1: error message, 2: time of the next attempt.
+#: core/src/class-queue.php:513
+#, php-format
+msgid "%1$s Next try at %2$s."
+msgstr ""
+
+#: core/src/class-security.php:36
+msgid "Free, usually invisible"
+msgstr ""
+
+#: core/src/class-security.php:42
+msgid "Privacy focused"
+msgstr ""
+
+#: core/src/class-security.php:48
+msgid "v2 checkbox or v3 invisible"
+msgstr ""
+
+#: core/src/class-security.php:54
+msgid "Checks entries in the background"
+msgstr ""
+
+#: core/src/class-security.php:187
+msgid "Please complete the anti-spam check, then send the form again."
+msgstr ""
+
+#: core/src/class-security.php:195
+#: core/src/class-security.php:198
+msgid "The anti-spam check failed. Please try again."
+msgstr ""
+
+#: core/src/class-security.php:219
+msgid "Unknown anti-spam service."
+msgstr ""
+
+#: core/src/class-security.php:252
+msgid "Paste the keys first."
+msgstr ""
+
+#: core/src/class-security.php:271
+msgid "CleanTalk did not accept this access key, or the account is not active."
+msgstr ""
+
+#. translators: %s: service name.
+#: core/src/class-security.php:274
+#, php-format
+msgid "Keys accepted by %s."
+msgstr ""
+
+#: core/src/class-security.php:279
+#: core/src/class-security.php:316
+#: core/src/class-security.php:319
+msgid "The service could not be reached. Please try again in a moment."
+msgstr ""
+
+#: core/src/class-security.php:283
+msgid "The service did not accept the secret key. Copy it again from your account."
+msgstr ""
+
+#: core/src/class-security.php:287
+msgid "The test check did not pass. Check that the site key and the secret key come from the same site in your account, and that this domain is allowed there."
+msgstr ""
+
+#. translators: %s: service name.
+#: core/src/class-security.php:290
+#, php-format
+msgid "Keys confirmed by %s: the test check passed on this site."
+msgstr ""
+
+#. translators: %s: service name.
+#: core/src/class-security.php:294
+#, php-format
+msgid "Secret key accepted by %s. Complete the test check and click again to confirm the site key too."
+msgstr ""
+
+#: core/src/class-security.php:296
+msgid "Saved. To confirm the keys, complete the test check below and click \"Save and check the keys\" again."
+msgstr ""
+
+#: core/src/class-security.php:349
+msgid "Blocked email address or domain"
+msgstr ""
+
+#: core/src/class-security.php:356
+msgid "Blocked word"
+msgstr ""
+
+#: core/src/class-security.php:462
+msgid "Saved. The default service has no keys yet, so forms do not show it until you add them."
+msgstr ""
+
+#: core/src/class-security.php:502
+#: core/src/class-settings.php:81
+msgid "Built-in protection"
+msgstr ""
+
+#: core/src/class-security.php:502
+msgid "Always on, invisible to visitors. No cookie and no outside service."
+msgstr ""
+
+#: core/src/class-security.php:503
+msgid "Hidden trap field"
+msgstr ""
+
+#: core/src/class-security.php:503
+msgid "Robots fill it, people never see it."
+msgstr ""
+
+#: core/src/class-security.php:504
+msgid "Minimum time to fill a form"
+msgstr ""
+
+#: core/src/class-security.php:504
+msgid "seconds"
+msgstr ""
+
+#: core/src/class-security.php:505
+msgid "Entries per visitor and per form"
+msgstr ""
+
+#: core/src/class-security.php:505
+msgid "per hour"
+msgstr ""
+
+#: core/src/class-security.php:506
+msgid "A form can set its own minimum time in its Settings › Spam protection."
+msgstr ""
+
+#: core/src/class-security.php:508
+msgid "Captcha and anti-spam services"
+msgstr ""
+
+#: core/src/class-security.php:508
+msgid "Set up as many as you like. New forms use the default one; each form can pick another one, or none, in its Settings › Spam protection."
+msgstr ""
+
+#: core/src/class-security.php:509
+msgid "Default for forms"
+msgstr ""
+
+#: core/src/class-security.php:509
+msgid "None (built-in protection only)"
+msgstr ""
+
+#: core/src/class-security.php:515
+msgid "Services"
+msgstr ""
+
+#: core/src/class-security.php:527
+msgid "Access key"
+msgstr ""
+
+#: core/src/class-security.php:529
+msgid "Site key"
+msgstr ""
+
+#: core/src/class-security.php:530
+msgid "Secret key"
+msgstr ""
+
+#: core/src/class-security.php:534
+msgid "Appearance"
+msgstr ""
+
+#: core/src/class-security.php:534
+msgid "Only when needed"
+msgstr ""
+
+#: core/src/class-security.php:534
+msgid "Always visible"
+msgstr ""
+
+#: core/src/class-security.php:536
+msgid "Version"
+msgstr ""
+
+#: core/src/class-security.php:536
+msgid "v3, invisible"
+msgstr ""
+
+#: core/src/class-security.php:536
+msgid "v2, checkbox"
+msgstr ""
+
+#: core/src/class-security.php:537
+msgid "Lowest score accepted (v3)"
+msgstr ""
+
+#: core/src/class-security.php:538
+msgid "The keys of a v2 site do not work for v3, and the other way round: create them for the version you choose."
+msgstr ""
+
+#: core/src/class-security.php:540
+msgid "CleanTalk is a paid service. It checks each entry in the background, with nothing shown to the visitor. Entries it flags go to Spam."
+msgstr ""
+
+#: core/src/class-security.php:549
+msgid "Test check"
+msgstr ""
+
+#: core/src/class-security.php:549
+msgid "reCAPTCHA v3 runs invisibly when you click \"Save and check the keys\": it confirms both keys and this domain."
+msgstr ""
+
+#: core/src/class-security.php:549
+msgid "Complete the check here, then click \"Save and check the keys\": it confirms both keys and this domain."
+msgstr ""
+
+#: core/src/class-security.php:560
+#: core/src/class-settings.php:83
+msgid "Blocklist and Akismet"
+msgstr ""
+
+#: core/src/class-security.php:560
+msgid "Entries that match are kept aside in Spam instead of reaching your inbox and your tools. Nothing is lost."
+msgstr ""
+
+#: core/src/class-security.php:561
+msgid "Email addresses and domains"
+msgstr ""
+
+#: core/src/class-security.php:561
+msgid "One per line: a full address, or a domain starting with @."
+msgstr ""
+
+#: core/src/class-security.php:562
+msgid "Words in the answers"
+msgstr ""
+
+#: core/src/class-security.php:562
+msgid "One per line. Not case sensitive."
+msgstr ""
+
+#: core/src/class-security.php:564
+msgid "Check entries with Akismet"
+msgstr ""
+
+#: core/src/class-security.php:564
+msgid "Uses the key of the Akismet plugin set up on this site. The answers, the email and the visitor's IP address are sent to Akismet."
+msgstr ""
+
+#: core/src/class-security.php:564
+msgid "Install and set up the Akismet plugin to use it."
+msgstr ""
+
+#: core/src/class-security.php:608
+msgid "Cloudflare receives the visitor's IP address and browser details to run the check. Mention it in your privacy policy."
+msgstr ""
+
+#: core/src/class-security.php:609
+msgid "hCaptcha (Intuition Machines) receives the visitor's IP address and browser details to run the check. Mention it in your privacy policy."
+msgstr ""
+
+#: core/src/class-security.php:610
+msgid "Google receives the visitor's IP address, browser details and how they use the page to run the check. Mention it in your privacy policy."
+msgstr ""
+
+#: core/src/class-security.php:611
+msgid "CleanTalk receives the answers, the email address and the visitor's IP address for each entry. Mention it in your privacy policy."
+msgstr ""
+
+#. translators: %s: service name, e.g. Mailchimp.
+#: core/src/class-service-api.php:42
+#, php-format
+msgid "Connect your %s account in Aluleth › Connections first."
+msgstr ""
+
+#: core/src/class-service-api.php:53
+msgid "API key"
+msgstr ""
+
+#: core/src/class-service-api.php:82
+#: core/src/class-service-fluentcrm.php:155
+#: core/src/class-service-kit.php:189
+#: core/src/class-service-mailpoet.php:158
+#: core/src/class-service-mautic.php:199
+msgid "No email address in this entry."
+msgstr ""
+
+#. translators: %s: service name.
+#: core/src/class-service-api.php:87
+#, php-format
+msgid "No %s list is chosen for this form."
+msgstr ""
+
+#: core/src/class-service-brevo.php:46
+msgid "Create or update Brevo contacts and add them to your lists."
+msgstr ""
+
+#: core/src/class-service-brevo.php:55
+msgid "In Brevo: your name (top right) › SMTP & API › API Keys › Generate a new API key."
+msgstr ""
+
+#: core/src/class-service-brevo.php:204
+msgid "This person unsubscribed in Brevo, so they were not added again."
+msgstr ""
+
+#. translators: %s: names of the lists, groups, forms or tags.
+#: core/src/class-service-brevo.php:250
+#, php-format
+msgid "Contact created and added to %s."
+msgstr ""
+
+#. translators: %s: names of the lists, groups, forms or tags.
+#: core/src/class-service-brevo.php:252
+#, php-format
+msgid "Contact updated and added to %s."
+msgstr ""
+
+#: core/src/class-service-brevo.php:261
+msgid "The phone is sent only in international format (for example +33 6 12 34 56 78). People who unsubscribed in Brevo are not added again."
+msgstr ""
+
+#: core/src/class-service-discord.php:41
+msgid "A message in a Discord channel for each entry."
+msgstr ""
+
+#: core/src/class-service-discord.php:87
+msgid "Discord webhook address"
+msgstr ""
+
+#: core/src/class-service-discord.php:89
+msgid "In Discord: the channel’s settings › Integrations › Webhooks › New Webhook › Copy Webhook URL."
+msgstr ""
+
+#: core/src/class-service-discord.php:100
+#: core/src/class-service-slack.php:100
+msgid "No account to connect here: paste the channel’s webhook address in the form’s Settings › Integrations."
+msgstr ""
+
+#: core/src/class-service-discord.php:109
+#: core/src/class-service-slack.php:109
+msgid "Each entry is posted with its answers and a link to it. Answers can hold personal data: post them only in a private channel."
+msgstr ""
+
+#: core/src/class-service-discord.php:166
+msgid "The Discord webhook address is missing or not valid (it starts with https://discord.com/api/webhooks/)."
+msgstr ""
+
+#: core/src/class-service-discord.php:173
+msgid "Posted in Discord."
+msgstr ""
+
+#: core/src/class-service-discord.php:176
+msgid "Discord refused the address: the webhook may have been deleted. Create a new one and paste it in the form."
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:41
+msgid "Create or update FluentCRM contacts with lists and tags, on this site."
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:68
+msgid "Install and activate the FluentCRM plugin to use it."
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:191
+msgid "FluentCRM did not accept the contact."
+msgstr ""
+
+#. translators: %s: error message from FluentCRM.
+#: core/src/class-service-fluentcrm.php:198
+#, php-format
+msgid "FluentCRM refused the contact: %s"
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:202
+msgid "subscribed"
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:203
+msgid "waiting for the email confirmation"
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:204
+msgid "not subscribed to emails"
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:205
+msgid "still unsubscribed"
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:206
+msgid "still bounced"
+msgstr ""
+
+#: core/src/class-service-fluentcrm.php:207
+msgid "still marked as spam"
+msgstr ""
+
+#. translators: %s: contact status, e.g. "subscribed".
+#: core/src/class-service-fluentcrm.php:212
+#, php-format
+msgid "Contact updated (%s)."
+msgstr ""
+
+#. translators: %s: contact status, e.g. "subscribed".
+#: core/src/class-service-fluentcrm.php:214
+#, php-format
+msgid "Contact created (%s)."
+msgstr ""
+
+#: core/src/class-service-kit.php:46
+msgid "Add subscribers to your Kit (ConvertKit) forms and tags."
+msgstr ""
+
+#: core/src/class-service-kit.php:55
+msgid "In Kit: Settings › Developer › Add a new key (a v4 API key)."
+msgstr ""
+
+#: core/src/class-service-kit.php:194
+msgid "Choose at least one Kit form or tag for this form."
+msgstr ""
+
+#: core/src/class-service-kit.php:206
+msgid "This person unsubscribed or bounced in Kit, so they were not added again."
+msgstr ""
+
+#: core/src/class-service-kit.php:239
+msgid "a chosen form no longer exists"
+msgstr ""
+
+#: core/src/class-service-kit.php:248
+msgid "a chosen tag no longer exists"
+msgstr ""
+
+#. translators: %s: problems.
+#: core/src/class-service-kit.php:253
+#, php-format
+msgid "The subscriber is saved in Kit, but: %s."
+msgstr ""
+
+#. translators: %s: names of the lists, groups, forms or tags.
+#: core/src/class-service-kit.php:260
+#: core/src/class-service-mailerlite.php:220
+#: core/src/class-service-mailpoet.php:228
+#, php-format
+msgid "Added to %s, waiting for the person to confirm by email."
+msgstr ""
+
+#. translators: %s: names of the lists, groups, forms or tags.
+#: core/src/class-service-kit.php:263
+#: core/src/class-service-mailerlite.php:223
+#: core/src/class-service-mailpoet.php:231
+#, php-format
+msgid "Subscribed to %s."
+msgstr ""
+
+#: core/src/class-service-kit.php:281
+msgid "With double opt-in, choose a Kit form that has double opt-in turned on: Kit sends its confirmation email. People who unsubscribed in Kit are not added again."
+msgstr ""
+
+#: core/src/class-service-mailchimp.php:41
+msgid "Add subscribers to your Mailchimp audiences, with tags and double opt-in."
+msgstr ""
+
+#: core/src/class-service-mailchimp.php:50
+msgid "In Mailchimp: Profile › Extras › API keys › Create A Key. It ends with your data centre, for example -us21."
+msgstr ""
+
+#: core/src/class-service-mailchimp.php:86
+msgid "This does not look like a Mailchimp API key: it should end with your data centre, for example -us21."
+msgstr ""
+
+#: core/src/class-service-mailchimp.php:238
+msgid "Mailchimp keeps this person unsubscribed (they unsubscribed or asked to be forgotten), so they were not added again."
+msgstr ""
+
+#: core/src/class-service-mailchimp.php:241
+msgid "The chosen Mailchimp audience no longer exists. Choose another one in the form’s Integrations."
+msgstr ""
+
+#. translators: %s: audience name.
+#: core/src/class-service-mailchimp.php:273
+#, php-format
+msgid "%s: waiting for the email confirmation"
+msgstr ""
+
+#. translators: %s: audience name.
+#: core/src/class-service-mailchimp.php:278
+#, php-format
+msgid "%s: still unsubscribed"
+msgstr ""
+
+#. translators: %s: audience name.
+#: core/src/class-service-mailchimp.php:282
+#, php-format
+msgid "%s: subscribed"
+msgstr ""
+
+#: core/src/class-service-mailchimp.php:294
+msgid "Audiences"
+msgstr ""
+
+#: core/src/class-service-mailchimp.php:303
+msgid "First name, last name and phone go to FNAME, LNAME and PHONE. People who unsubscribed in Mailchimp stay unsubscribed."
+msgstr ""
+
+#: core/src/class-service-mailerlite.php:46
+msgid "Add subscribers to your MailerLite groups."
+msgstr ""
+
+#: core/src/class-service-mailerlite.php:55
+msgid "In MailerLite: Integrations › API › Generate new token."
+msgstr ""
+
+#: core/src/class-service-mailerlite.php:183
+msgid "This person unsubscribed or bounced in MailerLite, so they were not added again."
+msgstr ""
+
+#: core/src/class-service-mailerlite.php:211
+msgid "MailerLite refused the subscriber."
+msgstr ""
+
+#: core/src/class-service-mailerlite.php:232
+msgid "Groups"
+msgstr ""
+
+#: core/src/class-service-mailerlite.php:241
+msgid "MailerLite’s own double opt-in setting for API subscribers decides whether they confirm by email. People who unsubscribed are not added again."
+msgstr ""
+
+#: core/src/class-service-mailpoet.php:41
+msgid "Add newsletter subscribers to your MailPoet lists, on this site."
+msgstr ""
+
+#: core/src/class-service-mailpoet.php:68
+msgid "Install and activate the MailPoet plugin to use it."
+msgstr ""
+
+#: core/src/class-service-mailpoet.php:162
+msgid "No MailPoet list is chosen, or the chosen list was deleted."
+msgstr ""
+
+#: core/src/class-service-mailpoet.php:189
+msgid "This person unsubscribed or bounced in MailPoet, so they were not subscribed again."
+msgstr ""
+
+#. translators: %s: names of the lists, groups, forms or tags.
+#: core/src/class-service-mailpoet.php:214
+#, php-format
+msgid "Added to %s, but MailPoet could not send its confirmation email, so the person cannot confirm yet. Check how MailPoet sends emails (MailPoet › Settings › Send with…)."
+msgstr ""
+
+#. translators: %s: names of the lists, groups, forms or tags.
+#: core/src/class-service-mailpoet.php:218
+#, php-format
+msgid "Subscribed to %s (MailPoet could not send its welcome email)."
+msgstr ""
+
+#. translators: %s: error message from MailPoet.
+#: core/src/class-service-mailpoet.php:221
+#, php-format
+msgid "MailPoet refused the subscriber: %s"
+msgstr ""
+
+#: core/src/class-service-mailpoet.php:240
+msgid "MailPoet’s own “sign-up confirmation” setting decides whether people confirm by email. People who unsubscribed in MailPoet are never added again."
+msgstr ""
+
+#: core/src/class-service-mautic.php:47
+msgid "Create or update Mautic contacts, with tags and segments."
+msgstr ""
+
+#: core/src/class-service-mautic.php:65
+msgid "Segments (optional)"
+msgstr ""
+
+#: core/src/class-service-mautic.php:76
+msgid "Mautic address"
+msgstr ""
+
+#: core/src/class-service-mautic.php:77
+msgid "For example https://mautic.example.com. In Mautic › Settings › Configuration › API Settings, turn on \"API enabled\" and \"Enable HTTP basic auth\"."
+msgstr ""
+
+#: core/src/class-service-mautic.php:81
+msgid "Mautic username"
+msgstr ""
+
+#: core/src/class-service-mautic.php:82
+msgid "A Mautic user that may create contacts. A user made just for this is best."
+msgstr ""
+
+#: core/src/class-service-mautic.php:86
+msgid "Password"
+msgstr ""
+
+#: core/src/class-service-mautic.php:107
+msgid "The Mautic address is not valid."
+msgstr ""
+
+#: core/src/class-service-mautic.php:132
+msgid "Mautic refused the username or password, or HTTP basic auth is off (Mautic › Settings › Configuration › API Settings)."
+msgstr ""
+
+#: core/src/class-service-mautic.php:134
+msgid "No Mautic API answered at this address. Check the address, and that \"API enabled\" is on in Mautic › Settings › Configuration › API Settings."
+msgstr ""
+
+#. translators: 1: Mautic contact id, 2: number of segments.
+#: core/src/class-service-mautic.php:241
+#, php-format
+msgid "Mautic contact #%1$d saved, added to %2$d segment."
+msgid_plural "Mautic contact #%1$d saved, added to %2$d segments."
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-service-slack.php:41
+msgid "A message in a Slack channel for each entry."
+msgstr ""
+
+#: core/src/class-service-slack.php:87
+msgid "Slack webhook address"
+msgstr ""
+
+#: core/src/class-service-slack.php:89
+msgid "In Slack: Tools › Apps › Incoming Webhooks (or api.slack.com/apps › your app › Incoming Webhooks › Add New Webhook), choose the channel, then copy the address."
+msgstr ""
+
+#: core/src/class-service-slack.php:189
+msgid "The Slack webhook address is missing or not valid (it starts with https://hooks.slack.com/)."
+msgstr ""
+
+#: core/src/class-service-slack.php:196
+msgid "Posted in Slack."
+msgstr ""
+
+#: core/src/class-service-slack.php:199
+msgid "Slack refused the address: the webhook may have been removed. Create a new one and paste it in the form."
+msgstr ""
+
+#: core/src/class-service-telegram.php:46
+msgid "A message from your own Telegram bot to you, a group or a channel, for each entry."
+msgstr ""
+
+#: core/src/class-service-telegram.php:82
+msgid "Send to"
+msgstr ""
+
+#: core/src/class-service-telegram.php:91
+msgid "A chat appears here once someone wrote to your bot (send it /start) or once the bot was added to the group or channel. Then click Refresh."
+msgstr ""
+
+#: core/src/class-service-telegram.php:102
+msgid "Bot token"
+msgstr ""
+
+#: core/src/class-service-telegram.php:103
+msgid "In Telegram, write to @BotFather: /newbot, choose a name, then copy the token it gives you. Then send /start to your new bot (or add it to your group)."
+msgstr ""
+
+#: core/src/class-service-telegram.php:119
+msgid "This does not look like a bot token (numbers, a colon, then letters)."
+msgstr ""
+
+#: core/src/class-service-telegram.php:136
+msgid "Telegram did not accept this bot token. Copy it again from @BotFather."
+msgstr ""
+
+#. translators: %s: person's name in Telegram.
+#: core/src/class-service-telegram.php:163
+#, php-format
+msgid "%s (private chat)"
+msgstr ""
+
+#: core/src/class-service-telegram.php:219
+msgid "No Telegram chat is chosen for this form."
+msgstr ""
+
+#. translators: %d: number of chats.
+#: core/src/class-service-telegram.php:242
+#, php-format
+msgid "Sent to %d Telegram chat."
+msgid_plural "Sent to %d Telegram chats."
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/src/class-service-webhook.php:33
+msgid "Webhook"
+msgstr ""
+
+#: core/src/class-service-webhook.php:42
+msgid "Send the data to any address: Zapier, Make, n8n, your CRM or your own code."
+msgstr ""
+
+#: core/src/class-service-webhook.php:88
+msgid "Address (URL)"
+msgstr ""
+
+#: core/src/class-service-webhook.php:90
+msgid "Each entry is posted to this address. Addresses on a local or private network are refused for safety."
+msgstr ""
+
+#: core/src/class-service-webhook.php:101
+msgid "Add the address in the form’s Settings › Integrations. Works with Zapier, Make and n8n."
+msgstr ""
+
+#: core/src/class-service-webhook.php:171
+msgid "The webhook address is missing or not valid."
+msgstr ""
+
+#. translators: %s: error message.
+#: core/src/class-service-webhook.php:213
+#, php-format
+msgid "The address did not answer (%s)."
+msgstr ""
+
+#. translators: %d: HTTP status code, e.g. 200.
+#: core/src/class-service-webhook.php:218
+#, php-format
+msgid "Delivered (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status code, e.g. 500.
+#: core/src/class-service-webhook.php:221
+#, php-format
+msgid "The address answered with an error (HTTP %d)."
+msgstr ""
+
+#: core/src/class-service.php:172
+msgid "Lists"
+msgstr ""
+
+#. translators: %s: error message.
+#: core/src/class-service.php:303
+#, php-format
+msgid "The service did not answer (%s)."
+msgstr ""
+
+#. translators: %s: service name.
+#: core/src/class-service.php:323
+#, php-format
+msgid "%s refused the key. Check the connection in Aluleth › Connections."
+msgstr ""
+
+#. translators: 1: service name, 2: HTTP status code, 3: error detail.
+#: core/src/class-service.php:326
+#, php-format
+msgid "%1$s answered with an error (HTTP %2$d). %3$s"
+msgstr ""
+
+#. translators: %s: amount.
+#: core/src/class-service.php:431
+#, php-format
+msgid "Paid: %s"
+msgstr ""
+
+#. translators: %s: form name.
+#: core/src/class-service.php:437
+#, php-format
+msgid "New entry: %s"
+msgstr ""
+
+#: core/src/class-service.php:440
+msgid "Open the entry"
+msgstr ""
+
+#: core/src/class-settings.php:45
+#: core/src/class-settings.php:200
+#: core/src/class-settings.php:217
+#: includes/class-admin.php:146
+#: includes/class-player.php:71
+#: includes/class-plugin.php:188
+msgid "Settings"
+msgstr ""
+
+#: core/src/class-settings.php:76
+msgid "Security"
+msgstr ""
+
+#: core/src/class-settings.php:77
+msgid "Keep spam out of your entries. These settings apply to every form."
+msgstr ""
+
+#: core/src/class-settings.php:82
+msgid "Captcha"
+msgstr ""
+
+#: core/src/class-settings.php:101
+msgid "Payments"
+msgstr ""
+
+#: core/src/class-settings.php:102
+msgid "Take payments in your forms with your own PayPal account."
+msgstr ""
+
+#: core/src/class-settings.php:123
+msgid "Access"
+msgstr ""
+
+#: core/src/class-settings.php:124
+msgid "Choose what each WordPress role can do. Administrators can always do everything."
+msgstr ""
+
+#: core/src/class-settings.php:127
+msgid "Roles"
+msgstr ""
+
+#: core/src/class-settings.php:144
+msgid "Data and privacy"
+msgstr ""
+
+#: core/src/class-settings.php:145
+msgid "What happens to your data when you delete a plugin."
+msgstr ""
+
+#: core/src/class-settings.php:151
+msgid "Licences"
+msgstr ""
+
+#: core/src/class-settings.php:152
+msgid "Licences of your Aluleth Pro add-ons."
+msgstr ""
+
+#: core/src/class-settings.php:200
+msgid "Settings sections"
+msgstr ""
+
+#: core/src/class-settings.php:236
+msgid "Save changes"
+msgstr ""
+
+#: core/src/class-settings.php:249
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#: core/src/class-settings.php:260
+#: includes/class-admin.php:404
+msgid "Settings saved."
+msgstr ""
+
+#: core/src/class-settings.php:294
+msgid "Contacts, consents, connections and send log"
+msgstr ""
+
+#: core/src/class-settings.php:295
+msgid "Shared by every Aluleth plugin, so they are deleted only with the last one."
+msgstr ""
+
+#: core/src/class-settings.php:306
+msgid "When you delete a plugin"
+msgstr ""
+
+#: core/src/class-settings.php:307
+msgid "By default your data is kept, so nothing is lost if you delete a plugin and install it again. Tick what should be erased for good when you delete the plugin from the Plugins screen. Deactivating a plugin never deletes anything."
+msgstr ""
+
+#: core/src/class-settings.php:308
+msgid "Delete on uninstall"
+msgstr ""
+
+#: core/src/class-settings.php:329
+msgid "Akismet (Automattic) receives the answers, the email address and the visitor's IP address of each entry to check it for spam."
+msgstr ""
+
+#: core/src/class-settings.php:338
+msgid "For your privacy policy"
+msgstr ""
+
+#: core/src/class-settings.php:338
+msgid "The outside services you turned on receive some visitor data:"
+msgstr ""
+
+#: core/src/class-setup.php:219
+#: core/src/class-setup.php:235
+#: core/src/class-setup.php:325
+msgid "Get started"
+msgstr ""
+
+#: core/src/class-setup.php:234
+msgid "A few short questions to get you going. Every step can be skipped."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: core/src/class-setup.php:265
+#, php-format
+msgid "%s is active. A few short questions set it up for your site."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: core/src/class-setup.php:265
+msgid "Set it up"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: core/src/class-setup.php:265
+msgid "Hide this notice"
+msgstr ""
+
+#: core/src/class-setup.php:329
+msgid "Steps"
+msgstr ""
+
+#. translators: 1: step number, 2: number of steps.
+#: core/src/class-setup.php:346
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr ""
+
+#: core/src/class-setup.php:355
+msgid "← Back"
+msgstr ""
+
+#: core/src/class-setup.php:361
+msgid "Skip"
+msgstr ""
+
+#: core/src/class-setup.php:363
+msgid "Finish"
+msgstr ""
+
+#: core/src/class-setup.php:363
+msgid "Save and continue"
+msgstr ""
+
+#: core/src/class-setup.php:365
+msgid "Finish later"
+msgstr ""
+
+#: core/src/class-setup.php:365
+msgid "Don’t show this again"
+msgstr ""
+
+#: core/src/class-site-style.php:87
+#: core/src/class-site-style.php:101
+msgid "Theme"
+msgstr ""
+
+#: includes/class-admin.php:61
+#: includes/class-admin.php:170
+#: includes/class-admin.php:171
+#: includes/class-privacy.php:97
+#: includes/class-screens.php:114
+#: includes/class-screens.php:161
+#: includes/class-screens.php:355
+#: includes/class-screens.php:396
+#: blocks/player/editor.js:20
+#: blocks/player/editor.js:29
+msgid "Video"
+msgstr ""
+
+#: includes/class-admin.php:74
+msgid "Plays and protects your videos"
+msgstr ""
+
+#: includes/class-admin.php:100
+msgid "Choose a video or audio file"
+msgstr ""
+
+#: includes/class-admin.php:101
+#: includes/class-screens.php:180
+#: includes/class-screens.php:429
+msgid "Choose an image"
+msgstr ""
+
+#: includes/class-admin.php:102
+msgid "Choose a subtitle file (.vtt)"
+msgstr ""
+
+#: includes/class-admin.php:103
+msgid "Use this file"
+msgstr ""
+
+#: includes/class-admin.php:104
+#: includes/class-screens.php:180
+#: includes/class-screens.php:330
+#: includes/class-screens.php:429
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin.php:105
+#: includes/class-screens.php:328
+msgid "Language code"
+msgstr ""
+
+#: includes/class-admin.php:106
+#: includes/class-screens.php:329
+msgid "Name in the menu"
+msgstr ""
+
+#: includes/class-admin.php:107
+msgid "Delete this video? Its statistics are deleted too. The file stays in the media library."
+msgstr ""
+
+#: includes/class-admin.php:108
+msgid "Copied"
+msgstr ""
+
+#: includes/class-admin.php:143
+#: includes/class-videos.php:37
+msgid "Videos"
+msgstr ""
+
+#: includes/class-admin.php:144
+#: includes/class-screens.php:103
+#: includes/class-screens.php:113
+#: blocks/player/editor.js:39
+#: blocks/player/editor.js:43
+msgid "Add a video"
+msgstr ""
+
+#. translators: 1: views, 2: watch time
+#: includes/class-admin.php:145
+#: includes/class-screens.php:312
+#: includes/class-screens.php:472
+msgid "Statistics"
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "You are not allowed to see this page."
+msgstr ""
+
+#: includes/class-admin.php:174
+msgid "Edit the video"
+msgstr ""
+
+#: includes/class-admin.php:247
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-admin.php:351
+msgid "Video saved."
+msgstr ""
+
+#: includes/class-admin.php:364
+#: includes/class-screens.php:144
+msgid "This video was not found."
+msgstr ""
+
+#. translators: %s: title
+#: includes/class-admin.php:372
+#, php-format
+msgid "%s is deleted. Its file is back in the media library."
+msgstr ""
+
+#: includes/class-player.php:57
+msgid "Play"
+msgstr ""
+
+#: includes/class-player.php:58
+msgid "Pause"
+msgstr ""
+
+#: includes/class-player.php:59
+msgid "Mute"
+msgstr ""
+
+#: includes/class-player.php:60
+msgid "Unmute"
+msgstr ""
+
+#: includes/class-player.php:61
+msgid "Volume"
+msgstr ""
+
+#: includes/class-player.php:62
+msgid "Seek"
+msgstr ""
+
+#: includes/class-player.php:63
+msgid "Speed"
+msgstr ""
+
+#: includes/class-player.php:64
+msgid "Normal"
+msgstr ""
+
+#: includes/class-player.php:65
+msgid "Subtitles"
+msgstr ""
+
+#: includes/class-player.php:66
+msgid "Off"
+msgstr ""
+
+#: includes/class-player.php:67
+#: includes/class-screens.php:186
+msgid "Chapters"
+msgstr ""
+
+#: includes/class-player.php:68
+msgid "Picture in picture"
+msgstr ""
+
+#: includes/class-player.php:69
+msgid "Full screen"
+msgstr ""
+
+#: includes/class-player.php:70
+msgid "Exit full screen"
+msgstr ""
+
+#: includes/class-player.php:72
+msgid "Close"
+msgstr ""
+
+#: includes/class-player.php:73
+msgid "Back 10 seconds"
+msgstr ""
+
+#: includes/class-player.php:74
+msgid "Forward 10 seconds"
+msgstr ""
+
+#: includes/class-player.php:75
+msgid "The video could not be played."
+msgstr ""
+
+#: includes/class-player.php:76
+msgid "The video was paused for too long. Press play again."
+msgstr ""
+
+#: includes/class-player.php:77
+msgid "Loading"
+msgstr ""
+
+#: includes/class-player.php:184
+msgid "This video was not found. Choose another one in the block or shortcode."
+msgstr ""
+
+#. translators: %s: title
+#: includes/class-player.php:210
+#: includes/class-player.php:215
+#, php-format
+msgid "Play: %s"
+msgstr ""
+
+#. translators: %s: name of the platform (YouTube, Vimeo)
+#: includes/class-player.php:221
+#, php-format
+msgid "Playing loads the video from %s."
+msgstr ""
+
+#: includes/class-player.php:228
+msgid "Log in"
+msgstr ""
+
+#: includes/class-plugin.php:159
+msgid "Video: add and change videos, see their statistics and settings"
+msgstr ""
+
+#: includes/class-plugin.php:161
+msgid "People with this access choose who may watch each video."
+msgstr ""
+
+#: includes/class-plugin.php:175
+msgid "Aluleth Video: videos, statistics and settings"
+msgstr ""
+
+#: includes/class-plugin.php:176
+msgid "Deleted with the plugin. Protected files are first moved back to the media library, which keeps every file."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-privacy.php:40
+#, php-format
+msgid "Aluleth Video counts how videos are watched: which video, on which page, how long, how far, and the kind of device. It keeps no IP address: a visitor is a random id kept in the browser (local storage). A view of a logged-in person is linked to their user id, so the administrators of the site can see whose views they are (with Aluleth Video Pro: their name and email, in the statistics and in a CSV export). Views are deleted after %d days (the setting \"Keep the views for\"). Protected videos use a session cookie (alvid_s) that ties their short-lived links to the browser. YouTube and Vimeo videos load from these platforms only when the visitor presses play. Change this text to match your own settings."
+msgstr ""
+
+#: includes/class-privacy.php:41
+msgid "Suggested text:"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-privacy.php:43
+#, php-format
+msgid "When you watch a video on this site, we count the views and how much of the video was watched, to know which videos are useful. We keep no IP address. If you are logged in, your views are linked to your account, and the people who run this site can see and export them. Views are kept for %d days. A session cookie is used to play protected videos. Videos from YouTube or Vimeo load from these services only when you press play, and their privacy policies then apply."
+msgstr ""
+
+#: includes/class-privacy.php:55
+#: includes/class-privacy.php:69
+#: includes/class-privacy.php:93
+msgid "Videos watched"
+msgstr ""
+
+#: includes/class-privacy.php:105
+msgid "Seconds watched"
+msgstr ""
+
+#: includes/class-screens.php:41
+msgid "HLS stream"
+msgstr ""
+
+#: includes/class-screens.php:41
+#: includes/class-screens.php:169
+msgid "Address"
+msgstr ""
+
+#: includes/class-screens.php:43
+msgid "Audio file"
+msgstr ""
+
+#: includes/class-screens.php:43
+msgid "Video file"
+msgstr ""
+
+#: includes/class-screens.php:54
+#: includes/class-screens.php:215
+msgid "Everyone"
+msgstr ""
+
+#: includes/class-screens.php:55
+#: includes/class-screens.php:216
+msgid "Logged-in people"
+msgstr ""
+
+#: includes/class-screens.php:56
+msgid "Chosen roles"
+msgstr ""
+
+#: includes/class-screens.php:57
+msgid "Members"
+msgstr ""
+
+#: includes/class-screens.php:65
+msgid "Administrators only"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/class-screens.php:78
+#, php-format
+msgid "%1$d h %2$02d min"
+msgstr ""
+
+#. translators: 1: minutes, 2: seconds
+#: includes/class-screens.php:82
+#, php-format
+msgid "%1$d min %2$02d s"
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-screens.php:85
+#, php-format
+msgid "%d s"
+msgstr ""
+
+#: includes/class-screens.php:97
+msgid "Your first video"
+msgstr ""
+
+#: includes/class-screens.php:97
+msgid "Add a video or audio file of the media library, a YouTube or Vimeo video, or the address of a video. Then show it anywhere with the \"Video player\" block or its shortcode."
+msgstr ""
+
+#: includes/class-screens.php:99
+msgid "To protect files, first check the protected folder in the settings: files are protected only once it is found closed to the web."
+msgstr ""
+
+#: includes/class-screens.php:99
+#: includes/class-screens.php:107
+#: includes/class-screens.php:263
+#: includes/class-screens.php:483
+msgid "Check the protected folder"
+msgstr ""
+
+#: includes/class-screens.php:114
+#: includes/class-screens.php:213
+msgid "Who may watch"
+msgstr ""
+
+#: includes/class-screens.php:114
+msgid "Views (30 days)"
+msgstr ""
+
+#: includes/class-screens.php:114
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-screens.php:125
+msgid "Protected"
+msgstr ""
+
+#: includes/class-screens.php:162
+msgid "Title"
+msgstr ""
+
+#: includes/class-screens.php:163
+msgid "Where the video is"
+msgstr ""
+
+#: includes/class-screens.php:164
+msgid "A video or audio file of the media library"
+msgstr ""
+
+#: includes/class-screens.php:166
+msgid "Choose a file"
+msgstr ""
+
+#: includes/class-screens.php:167
+msgid "MP4 (H.264 and AAC) plays everywhere. WebM, MOV, MP3, M4A and OGG work too. Large files: upload them with the media library, or by FTP and a media plugin."
+msgstr ""
+
+#: includes/class-screens.php:168
+msgid "A YouTube or Vimeo video, or the address of a video file or HLS stream (.m3u8)"
+msgstr ""
+
+#: includes/class-screens.php:180
+msgid "Poster image"
+msgstr ""
+
+#: includes/class-screens.php:181
+msgid "Shown before the video plays. For YouTube and Vimeo, the video's own picture is copied into your media library when you save, so visitors load nothing from these platforms before they press play."
+msgstr ""
+
+#: includes/class-screens.php:185
+msgid "Chapters and subtitles"
+msgstr ""
+
+#: includes/class-screens.php:186
+msgid "Introduction"
+msgstr ""
+
+#: includes/class-screens.php:186
+msgid "The first steps"
+msgstr ""
+
+#: includes/class-screens.php:186
+msgid "Questions"
+msgstr ""
+
+#: includes/class-screens.php:187
+msgid "One chapter per line: its time, then its name. They show on the progress bar and in the Chapters menu. Not used for YouTube and Vimeo, which have their own."
+msgstr ""
+
+#: includes/class-screens.php:188
+msgid "Subtitles (.vtt files)"
+msgstr ""
+
+#: includes/class-screens.php:192
+msgid "Add subtitles"
+msgstr ""
+
+#: includes/class-screens.php:217
+msgid "People with these roles"
+msgstr ""
+
+#: includes/class-screens.php:221
+msgid "Members of these levels (Aluleth Membership)"
+msgstr ""
+
+#: includes/class-screens.php:253
+msgid "Text for the others"
+msgstr ""
+
+#: includes/class-screens.php:253
+#: includes/class-stream.php:230
+msgid "Log in to watch this video."
+msgstr ""
+
+#: includes/class-screens.php:254
+msgid "Administrators always see the video."
+msgstr ""
+
+#: includes/class-screens.php:255
+msgid "Public playback: for a YouTube or Vimeo video or the address of a file on another site, these rules only keep the video out of the pages of this site. It stays public where it is hosted: anyone with its address can watch it there."
+msgstr ""
+
+#: includes/class-screens.php:258
+#: includes/class-screens.php:436
+msgid "Protection"
+msgstr ""
+
+#: includes/class-screens.php:259
+msgid "Protect the file of this video"
+msgstr ""
+
+#: includes/class-screens.php:260
+msgid "The file moves to a protected folder and plays through short-lived links made for each viewer: no address of the file in the page, no download button, no playing from another site or from a copied link. Only for files of the media library. No player can stop a screen recording."
+msgstr ""
+
+#: includes/class-screens.php:263
+msgid "Files are protected only once the folder is checked and closed:"
+msgstr ""
+
+#: includes/class-screens.php:266
+msgid "File protection is turned off for the whole site in Settings."
+msgstr ""
+
+#: includes/class-screens.php:266
+msgid "A file already in the protected folder keeps playing through protected links until this video is saved: it then moves back to the media library."
+msgstr ""
+
+#: includes/class-screens.php:271
+msgid "Display"
+msgstr ""
+
+#: includes/class-screens.php:272
+msgid "Shape"
+msgstr ""
+
+#: includes/class-screens.php:274
+msgid "Wide (16:9)"
+msgstr ""
+
+#: includes/class-screens.php:276
+msgid "Square (1:1)"
+msgstr ""
+
+#: includes/class-screens.php:277
+msgid "Vertical (9:16)"
+msgstr ""
+
+#: includes/class-screens.php:278
+msgid "Cinema (21:9)"
+msgstr ""
+
+#: includes/class-screens.php:283
+msgid "Start at (m:ss)"
+msgstr ""
+
+#: includes/class-screens.php:284
+msgid "Play by itself when it comes into view (without sound)"
+msgstr ""
+
+#: includes/class-screens.php:285
+msgid "Start without sound"
+msgstr ""
+
+#: includes/class-screens.php:286
+msgid "Play again from the start at the end"
+msgstr ""
+
+#: includes/class-screens.php:287
+msgid "Small player in the corner while scrolling"
+msgstr ""
+
+#: includes/class-screens.php:289
+msgid "As in the settings"
+msgstr ""
+
+#: includes/class-screens.php:290
+msgid "Yes"
+msgstr ""
+
+#: includes/class-screens.php:291
+msgid "No"
+msgstr ""
+
+#: includes/class-screens.php:303
+msgid "Save the video"
+msgstr ""
+
+#: includes/class-screens.php:303
+msgid "Add the video"
+msgstr ""
+
+#: includes/class-screens.php:305
+msgid "Show it with the \"Video player\" block, or this shortcode:"
+msgstr ""
+
+#: includes/class-screens.php:309
+msgid "Preview"
+msgstr ""
+
+#. translators: 1: views, 2: watch time
+#: includes/class-screens.php:312
+#, php-format
+msgid "Last 30 days: %1$s views, %2$s watched."
+msgstr ""
+
+#: includes/class-screens.php:313
+msgid "Delete the video"
+msgstr ""
+
+#: includes/class-screens.php:347
+msgid "Statistics are turned off in Settings: nothing new is counted."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-screens.php:353
+#, php-format
+msgid "Last %d day"
+msgid_plural "Last %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screens.php:355
+msgid "Every video"
+msgstr ""
+
+#: includes/class-screens.php:359
+msgid "Show"
+msgstr ""
+
+#: includes/class-screens.php:363
+#: includes/class-screens.php:396
+msgid "Views"
+msgstr ""
+
+#: includes/class-screens.php:364
+#: includes/class-screens.php:396
+msgid "Viewers"
+msgstr ""
+
+#: includes/class-screens.php:365
+#: includes/class-screens.php:396
+msgid "Watch time"
+msgstr ""
+
+#: includes/class-screens.php:366
+#: includes/class-screens.php:396
+msgid "Watched on average"
+msgstr ""
+
+#: includes/class-screens.php:374
+msgid "Views per day"
+msgstr ""
+
+#: includes/class-screens.php:380
+msgid "How far people watch"
+msgstr ""
+
+#. translators: %d: percentage of the video
+#: includes/class-screens.php:384
+#, php-format
+msgid "%d %% of the video"
+msgstr ""
+
+#: includes/class-screens.php:386
+msgid "Share of the views that reached each point. For YouTube and Vimeo, the time comes from their player once the visitor presses play: how long and how far are counted as for files, and a view whose player sent no time counts only the play."
+msgstr ""
+
+#: includes/class-screens.php:389
+msgid "Most watched"
+msgstr ""
+
+#: includes/class-screens.php:391
+msgid "The 50 most watched videos of the period. Choose a video above for its own numbers."
+msgstr ""
+
+#: includes/class-screens.php:394
+msgid "No views in this period yet."
+msgstr ""
+
+#: includes/class-screens.php:407
+msgid "(deleted)"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-screens.php:414
+#, php-format
+msgid "A view is one play of a video on one page. Each view keeps the video, the page, the kind of device, how long and how far it was watched, and when. No IP address is kept: a visitor is a random id kept by their browser. A view of a logged-in person is linked to their account (user id), so administrators can see whose views they are: Aluleth Video Pro lists them by name and email and puts them in its CSV file. Views older than %d days are deleted (Settings › Statistics)."
+msgstr ""
+
+#: includes/class-screens.php:426
+msgid "Look"
+msgstr ""
+
+#: includes/class-screens.php:427
+msgid "Accent colour"
+msgstr ""
+
+#: includes/class-screens.php:429
+msgid "Logo on the videos"
+msgstr ""
+
+#: includes/class-screens.php:430
+msgid "Link of the logo (optional)"
+msgstr ""
+
+#: includes/class-screens.php:431
+msgid "Speeds in the menu"
+msgstr ""
+
+#: includes/class-screens.php:432
+msgid "Small player in the corner while a video plays and the page scrolls"
+msgstr ""
+
+#: includes/class-screens.php:433
+msgid "Keyboard shortcuts (space, arrows, M, F, C, 0–9)"
+msgstr ""
+
+#: includes/class-screens.php:437
+msgid "Protect the files of videos that ask for it"
+msgstr ""
+
+#: includes/class-screens.php:438
+msgid "No right-click menu on the player (no \"Save video as\")"
+msgstr ""
+
+#: includes/class-screens.php:439
+msgid "A link to a protected file works for (minutes)"
+msgstr ""
+
+#: includes/class-screens.php:440
+msgid "The player asks for a new link by itself when a video is paused longer than that."
+msgstr ""
+
+#: includes/class-screens.php:441
+msgid "Who sends the files"
+msgstr ""
+
+#: includes/class-screens.php:443
+msgid "WordPress, in pieces of 4 MB (works everywhere)"
+msgstr ""
+
+#: includes/class-screens.php:444
+msgid "The web server: X-Sendfile (Apache with mod_xsendfile, LiteSpeed)"
+msgstr ""
+
+#: includes/class-screens.php:445
+msgid "The web server: X-Accel-Redirect (Nginx, with the rule below)"
+msgstr ""
+
+#: includes/class-screens.php:458
+msgid "Check the folder before you protect the first video: a file is protected, and a stream encrypted, only once a check found the folder closed. The check asks for four test files of the folder over the web (an original, a segment and a key file of a stream), as a visitor would; each one must be refused."
+msgstr ""
+
+#. translators: 1: test file, 2: HTTP status, or "no answer"
+#: includes/class-screens.php:464
+#, php-format
+msgid "answered %d"
+msgstr ""
+
+#. translators: 1: test file, 2: HTTP status, or "no answer"
+#: includes/class-screens.php:464
+msgid "no answer"
+msgstr ""
+
+#: includes/class-screens.php:468
+msgid "Check it yourself"
+msgstr ""
+
+#: includes/class-screens.php:468
+msgid "Open these addresses in a private window: each one must show an error page (403 Forbidden or 404), never the words aluleth-video-check."
+msgstr ""
+
+#: includes/class-screens.php:469
+msgid "Rule for Nginx"
+msgstr ""
+
+#: includes/class-screens.php:473
+msgid "Count views and watch time"
+msgstr ""
+
+#: includes/class-screens.php:474
+msgid "Keep the views for (days)"
+msgstr ""
+
+#: includes/class-screens.php:475
+msgid "No IP address is kept: a visitor is a random id kept by their browser. Views of logged-in people are linked to their account (user id): administrators can see them, and Aluleth Video Pro shows their name and email and exports them in a CSV file. Views older than this are deleted every day; a person's views are in the WordPress export and erase tools."
+msgstr ""
+
+#: includes/class-screens.php:482
+msgid "Save the settings"
+msgstr ""
+
+#: includes/class-storage.php:138
+msgid "WordPress gives no usable uploads folder (Settings › Media, or the UPLOADS setting of the site), so the protected folder cannot be made."
+msgstr ""
+
+#: includes/class-storage.php:141
+msgid "The protected folder could not be created in wp-content/uploads."
+msgstr ""
+
+#. translators: 1: file name, 2: folder
+#: includes/class-storage.php:157
+#, php-format
+msgid "The file %1$s of the protected folder could not be written. Check that WordPress may write in %2$s, then check the folder again."
+msgstr ""
+
+#: includes/class-storage.php:249
+msgid "This media was not found."
+msgstr ""
+
+#: includes/class-storage.php:280
+msgid "The file of this video was not found on the server."
+msgstr ""
+
+#: includes/class-storage.php:290
+#: includes/class-storage.php:293
+msgid "The file could not be moved to the protected folder."
+msgstr ""
+
+#: includes/class-storage.php:316
+#: includes/class-storage.php:330
+msgid "The file could not be moved back to the media library."
+msgstr ""
+
+#: includes/class-storage.php:510
+msgid "The file was not protected. Fix the folder in Aluleth › Video › Settings, check it again, then save the video again."
+msgstr ""
+
+#: includes/class-storage.php:522
+msgid "Checked: the protected folder cannot be opened from the web."
+msgstr ""
+
+#: includes/class-storage.php:524
+msgid "The protected folder can be opened from the web, so its files are not protected. Your server does not read .htaccess files (Nginx?): add the rule shown in the settings, then check again."
+msgstr ""
+
+#: includes/class-storage.php:526
+msgid "The files that close the protected folder could not be written."
+msgstr ""
+
+#: includes/class-storage.php:528
+msgid "The check gave no clear answer (the site could not reach itself, or the server answered with an error or a redirect), so the protected folder is not taken as closed."
+msgstr ""
+
+#: includes/class-storage.php:530
+msgid "The protected folder has not been checked yet."
+msgstr ""
+
+#. translators: %s: error of the request
+#: includes/class-storage.php:547
+#, php-format
+msgid "The site could not verify its own HTTPS certificate when it asked for the test files (%s), so the protected folder is not taken as closed. Open the addresses under \"Check it yourself\" in a private window: each one must be refused (403 or 404). Then give the site a valid certificate for its address and check again."
+msgstr ""
+
+#: includes/class-storage.php:556
+msgid "The check gave no clear answer: the addresses of the test files redirect to another address (for example from http to https), so the answer does not come from the folder itself and it is not taken as closed. The address of the uploads must be the one visitors use: check the WordPress Address and Site Address in Settings › General, or open the addresses under \"Check it yourself\" in a private window: each one must be refused (403 or 404)."
+msgstr ""
+
+#: includes/class-storage.php:559
+msgid "Another plugin or a setting of the site turned off the verification of HTTPS certificates for these requests, so their answers cannot be trusted and the protected folder is not taken as closed. Turn it back on, or open the addresses under \"Check it yourself\" in a private window: each one must be refused (403 or 404)."
+msgstr ""
+
+#: includes/class-stream.php:187
+#: includes/class-stream.php:215
+msgid "This video is not available."
+msgstr ""
+
+#: includes/class-stream.php:230
+msgid "This video is for members only."
+msgstr ""
+
+#: includes/class-videos.php:156
+msgid "Choose a video or audio file of the media library."
+msgstr ""
+
+#: includes/class-videos.php:159
+msgid "This YouTube or Vimeo address was not recognised."
+msgstr ""
+
+#: includes/class-videos.php:162
+msgid "Enter the address of the video."
+msgstr ""
+
+#: includes/class-videos.php:177
+msgid "This file is not a video or audio file."
+msgstr ""
+
+#: includes/class-videos.php:191
+msgid "Untitled video"
+msgstr ""
+
+#: includes/functions.php:35
+msgid "Aluleth Video needs a newer version of your other Aluleth plugins. Please update them."
+msgstr ""
+
+#: blocks/player/editor.js:16
+msgid "Choose a video…"
+msgstr ""
+
+#: blocks/player/editor.js:32
+msgid "Largest width (for example 720px)"
+msgstr ""
+
+#: blocks/player/editor.js:43
+msgid "Video player"
+msgstr ""
+
+#: blocks/player/editor.js:43
+msgid "Choose a video of Aluleth Video."
+msgstr ""
+
+#: blocks/player/editor.js:43
+msgid "Add a first video in Aluleth › Video."
+msgstr ""
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr ""
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "player"
+msgstr ""
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "youtube"
+msgstr ""
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "vimeo"
+msgstr ""
+
+#: blocks/player/block.json
+msgctxt "block keyword"
+msgid "audio"
+msgstr ""
+

@@ -1,0 +1,59 @@
+/* Aluleth Video admin */
+.alvid-admin { --alvid-line: #dcdcde; --alvid-soft: #f6f7f7; --alvid-muted: #646970; --alvid-bad: #b32d2e; --alvid-good: #00703c; --alvid-warn: #996800; }
+.alvid-admin .alvid-tabs { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.5rem; }
+.alvid-admin .alvid-tabs a { padding: 0.45rem 0.9rem; border-radius: 6px; text-decoration: none; color: inherit; }
+.alvid-admin .alvid-tabs a.is-current { background: #1d2327; color: #fff; }
+.alvid-admin .al-card h2 { margin-top: 0; }
+.alvid-admin .al-card + .al-card, .alvid-admin form + .al-card, .alvid-admin .al-card + form, .alvid-admin .alvid-cards + .al-card { margin-top: 1rem; }
+.alvid-admin label { font-weight: 600; }
+.alvid-admin fieldset label, .alvid-admin .alvid-sub label, .alvid-admin p > label:has(input[type="checkbox"]), .alvid-admin p > label:has(input[type="radio"]), .alvid-admin .alvid-track label { font-weight: 400; }
+.alvid-admin p > label:not(:has(input[type="checkbox"], input[type="radio"])) { display: block; margin-bottom: 0.25rem; }
+.alvid-admin legend, .alvid-admin .alvid-label { font-weight: 600; margin-bottom: 0.35rem; }
+.alvid-admin textarea, .alvid-admin .regular-text, .alvid-admin .large-text { max-width: 100%; }
+.alvid-grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr); align-items: start; }
+.alvid-grid--settings { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.alvid-main, .alvid-side { display: grid; gap: 1rem; min-width: 0; }
+.alvid-main .al-card + .al-card, .alvid-side .al-card + .al-card { margin-top: 0; }
+@media (max-width: 960px) { .alvid-grid { grid-template-columns: minmax(0, 1fr); } }
+.alvid-sub { margin: -0.25rem 0 0.75rem 1.6rem; }
+.alvid-poster img { display: block; max-width: 320px; width: 100%; height: auto; border-radius: 6px; margin: 0.25rem 0; }
+.alvid-poster--small img { max-width: 120px; }
+.alvid-filename { color: var(--alvid-muted); overflow-wrap: anywhere; }
+.alvid-tracks { display: grid; gap: 0.5rem; margin-bottom: 0.5rem; }
+.alvid-track { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; padding: 0.5rem 0.75rem; border: 1px solid var(--alvid-line); border-radius: 6px; }
+.alvid-danger { color: var(--alvid-bad) !important; }
+.alvid-admin .button.alvid-danger { border-color: var(--alvid-bad); }
+.alvid-warn { color: var(--alvid-warn); }
+.alvid-submit { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 1rem; }
+.alvid-code { cursor: copy; user-select: all; }
+.alvid-preview .alvid { max-width: 720px; }
+.alvid-delete { margin-top: 1rem; }
+.alvid-inline { display: inline-block; margin-top: 0.5rem; }
+.alvid-table-wrap { overflow-x: auto; }
+.alvid-table td { vertical-align: middle; }
+.alvid-row { display: flex; align-items: center; gap: 0.75rem; }
+.alvid-thumb { display: block; width: 96px; height: 54px; object-fit: cover; border-radius: 4px; flex: 0 0 96px; }
+.alvid-thumb--none { background: linear-gradient(135deg, #1d2327, #3858e9); }
+.alvid-pill { display: inline-block; margin-left: 0.35rem; padding: 0.05rem 0.5rem; border-radius: 99px; font-size: 12px; background: #f0f0f1; }
+.alvid-pill--lock { background: #e6f4ea; color: #0b5c2f; }
+.alvid-empty { max-width: 640px; }
+.alvid-filter { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.5rem 0 1rem; }
+.alvid-filter label { font-weight: 600; }
+.alvid-cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.alvid-admin .alvid-cards .al-card { margin: 0; }
+.alvid-card__label { display: block; color: var(--alvid-muted); }
+.alvid-card__value { display: block; font-size: 26px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.alvid-chart { display: flex; align-items: flex-end; gap: 2px; height: 140px; padding-top: 0.5rem; border-bottom: 1px solid var(--alvid-line); }
+.alvid-chart__bar { flex: 1 1 0; min-width: 2px; min-height: 1px; background: #3858e9; border-radius: 2px 2px 0 0; }
+.alvid-reach { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.5rem; max-width: 640px; }
+.alvid-reach li { display: grid; grid-template-columns: 9rem minmax(0, 1fr) 3.5rem; gap: 0.75rem; align-items: center; font-variant-numeric: tabular-nums; }
+.alvid-reach__bar { height: 10px; border-radius: 5px; background: var(--alvid-soft); overflow: hidden; }
+.alvid-reach__bar span { display: block; height: 100%; background: #3858e9; }
+.alvid-state { padding: 0.5rem 0.75rem; border-left: 3px solid; background: var(--alvid-soft); }
+.alvid-state--good { border-color: var(--alvid-good); }
+.alvid-state--bad { border-color: var(--alvid-bad); }
+.alvid-state--warn { border-color: var(--alvid-warn); }
+.alvid-pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 0.75rem; background: #1d2327; color: #f0f0f1; border-radius: 6px; }
+.alvid-more summary { cursor: pointer; color: #2271b1; }
+.alvid-admin .alvid-grid > .al-card, .alvid-admin .alvid-grid > div > .al-card { margin-top: 0; margin-bottom: 0; }
+.alvid-admin select { max-width: 100%; }
